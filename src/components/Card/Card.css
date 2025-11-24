@@ -1,0 +1,113 @@
+@media (max-width: 1199px){
+    .container-card {
+        width: 100%;
+    }
+}
+.body{
+    width: 95%;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: auto;
+}
+.container-card {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}  
+.container-card .card {
+    position: relative;
+    width: 600px;
+    height: 350px;
+    margin: 20px;
+    display: flex;
+    transition: 0.5s;
+    justify-content: flex-start;
+    align-items: center;
+    background: linear-gradient(45deg, #1a2f3f, #7094ce);
+}
+.container-card .card img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 400px;
+    transition: 0.5s;
+}
+.container-card .card:hover img {
+    left: 73%;
+    height: 500px;
+}
+.container-card .card .content-card {
+    position: relative;
+    width: 50%;
+    left: 20%;
+    padding: 20px 20px 20px 40px;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s;
+}
+.container-card .card:hover .content-card {
+    left: -25%;
+    opacity: 1;
+    visibility: visible;
+}
+.container-card .card .content-card h2 {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 2.2em;
+    font-weight: 800;
+    line-height: 1em;
+}
+.container-card .card .content-card p {
+    color: #fff;
+}
+.container-card .card .content-card a {
+    position: relative;
+    color: #111;
+    background: #fff;
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
+@media (max-width: 991px) {
+    .container-card .card {
+        width: auto;
+        max-width: 600px;
+        align-items: flex-start;
+    }
+    .container-card .card:hover {
+        height: 600px;
+    }
+    .container-card .card:hover img {
+        left: 50%;
+        height: 350px;
+    }
+    .container-card .content-card {
+        width: 100%;
+        left: 20%;
+        padding: 40px;
+    }
+}
+
+@media (max-width: 767px) {
+    .container-card {
+        flex-direction: column;
+    }
+    .container-card .card {
+        margin: 40px 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .container-card .content-card {
+        padding: 40px;
+    }
+    .container-card .card:hover img {
+        height: 300px;
+    }
+}

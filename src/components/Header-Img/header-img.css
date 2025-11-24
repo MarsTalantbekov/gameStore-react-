@@ -1,0 +1,8 @@
+.header-img{
+    width: 90%;
+    height: 100%;
+    background-image: url(../Header/img/gta-5.jpg);
+    background-size: cover;
+    position: absolute;
+    z-index: -2;
+}

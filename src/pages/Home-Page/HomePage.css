@@ -1,0 +1,6 @@
+.game-page{
+    display: flex;
+    flex-wrap: wrap;
+    width: 90%;
+    margin: auto;
+}

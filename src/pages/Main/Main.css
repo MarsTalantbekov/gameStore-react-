@@ -1,0 +1,24 @@
+/* @media (max-width: 991px){
+    .header-home{
+        width: 100%;
+    }
+} */
+.header-home{
+    width: 100%;
+    height: 98vh;
+    background-image: url(./left4dead.jpg);
+    /* background-image: url(./mado-photo.jpg); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    z-index: -2;
+}
+/* .header-home::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5), rgba(0,0,0,.5), rgba(0,0,0,.5));
+} */

@@ -1,0 +1,61 @@
+.passing{
+    width: 100%;
+    height: 100%;
+    background-image: url(./img/img-01.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+.passing__title{
+    /* text-align: center; */
+    font-weight: 800;
+    margin-top: 10%;
+}
+.passing__descr{
+    font-weight: 800;
+}
+iframe{
+    border-radius: 10px;
+    box-shadow: 5px 0 10px rgba(0,0,0,0.5);;
+}
+iframe:hover{
+    color: aqua;
+}
+.iframe{
+    display: flex;
+    justify-content: space-around;
+}
+/* .mk-11{
+    margin-left: 10%;
+} */
+.mk-iframe{
+    display: flex;
+    flex-direction: column;
+}
+.mk-title{
+    margin-top: 5%;
+}
+.dark-left{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5%;
+}
+.dark-souls-title{
+    margin-top: 5%;
+    margin-bottom: 10%;
+}
+.left4-title{
+    margin-top: 5%;
+}
+.skyrim-tlou{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5%;
+}
+.skyrim-title{
+    margin-top: 5%;
+    margin-bottom: 10%;
+}
+.tlou-title{
+    margin-bottom: 30%;
+    margin-top: 5%;
+}

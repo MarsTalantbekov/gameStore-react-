@@ -1,0 +1,58 @@
+
+.header{
+    width: 80%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    margin: auto;
+    position: absolute;
+    z-index: 2;
+    left: 5px;
+    right: 5px;
+}
+.rout{
+    margin: 15px 10px 0 35%;
+}
+.route:hover{
+    color: #5a63ff;
+}
+.homepage{
+    margin-right: 15px;
+    font-weight: 700;
+}
+.gamepage{
+    font-weight: 700;
+}
+.wrapper{
+    display: flex;
+    flex-grow: 1;
+}
+.register-login{
+    display: flex;
+}
+.header__store-title{
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+.header__store-title:hover{
+    color: rgb(255, 224, 224);
+}
+.header__cart-btn-wrapper{
+    justify-content: flex-end;
+}
+.icon-header:hover{
+    color: #5a63ff;
+}
+/* .register-login:hover{
+    color: white;
+    opacity: 0;
+} */
+
+/* .carousel{
+    position: relative;
+    z-index: -2;
+} */

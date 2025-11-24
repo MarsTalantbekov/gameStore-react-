@@ -1,0 +1,190 @@
+@media (max-width: 991px){
+  .mk-fortnite{
+    margin-right: 5%;
+  }
+  .news-date{
+    font-size: 10px;
+  }
+  .games .content-title{
+    font-size: 12px;
+  }
+}
+.news{
+  display: flex;
+  flex-direction: column;
+  word-break: break-all;
+  /* border: 1px solid rgba(0, 0, 0, 0.274); */
+  width: 80%;
+  margin: auto;
+  margin-top: 5%;
+}
+.news-title-btn{
+  display: flex;
+}
+.news-title{
+  font-weight: 800;
+  margin-right: 35px;
+}
+.content-img{
+  width: 60%;
+  height: 65%;
+  border-radius: 15px;
+}
+.news-date{
+  margin-top: 10px;
+  opacity: 0.6;
+}
+.content-title{
+  font-size: 16px;
+  font-weight: bold;
+}
+.bloc-tabs {
+  display: flex;
+}
+.tabs {
+  padding: 0 20px;
+  /* text-align: center; */
+  /* width: 50%; */
+  background: black;
+  /* rgba(128, 128, 128, 0.075) */
+  cursor: pointer;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.274);
+  box-sizing: content-box;
+   position: relative;
+  outline: none;
+  border-radius: 15px;
+  color: white;
+  font-weight: bold;
+  margin-right: 15px;
+}
+.tabs:not(:last-child){
+  border-right: 1px solid rgba(0, 0, 0, 0.274);
+}
+.active-tabs  {
+  background: rgb(85, 88, 237);
+  border-radius: 15px;
+  border-bottom: 1px solid transparent;
+  padding: 10px;
+  transition: 0.3s;
+}   
+button {
+  border: none;
+}
+.content-tabs {
+  flex-grow : 1;
+  margin-top: 20px;
+  width: 100%;
+}
+.content {
+  background: black;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+  display: none;
+}
+.content h2 {
+  padding: 0px 0 5px 0px;
+}
+.active-content {
+  display: block;
+}
+.games{
+  width: 100%;
+  display: flex;
+  /* transition: 0.5s; */
+}
+.assassin-cs-go{
+  width: 100%;
+  height: 50%;
+}
+.assassin{
+  width: 100%;
+  height: 80%;
+}
+.assassin-img{
+  width: 100%;
+  height: 100%;
+}
+.cs-go{
+  width: 100%;
+  height: 100%;
+  margin-top: 5%;
+}
+.cs-go-img{
+  width: 85%;
+}
+.mk-fortnite{
+  width: 80%;
+  height: 50%;
+}
+.mk{
+  width: 100%;
+  height: 75%;
+  margin: 0 5%;
+}
+.mk-img{
+  width: 85%;
+  height: 80%;
+}
+.fortnite{
+  width: 100%;
+  height: 80%;
+  margin-top: 5%;
+  margin-left: 4.6%;
+}
+.fortnite-img{
+  width: 85%;
+  height: 100%;
+}
+.dota-cod{
+  width: 80%;
+  height: 50%;
+}
+.dota{
+  width: 75%;
+  height: 75%;
+  margin-top: 5%;
+}
+.dota-img{
+  width: 100%;
+  height: 100%;
+}
+.cod{
+  width: 75%;
+  height: 80%;
+}
+.cod-img{
+  width: 100%;
+  height: 100%;
+}
+/* =================================Релиз */
+.releases{
+  width: 100%;
+  display: flex;
+}
+.releases__cod{
+  width: 40%;
+  height: 70%;
+  margin-right: 20%;
+}
+.releases__assassin{
+  width: 70%;
+  height: 80%;
+}
+
+/* ================================PS */
+.ps{
+  display: flex;
+}
+.ps__assassin{
+  width: 75%;
+  height: 80%;;
+}
+.ps__mk{
+  width: 60%;
+  height: 75%;
+}
+.ps__fortnite{
+  width: 60%;
+  height: 100%;
+}

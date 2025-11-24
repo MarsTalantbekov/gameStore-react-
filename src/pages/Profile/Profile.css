@@ -1,0 +1,39 @@
+.profile__title {
+    font-weight: 800;
+    position: relative;
+    bottom: -150px;
+}
+.profile{
+    width: 80%;
+    margin: auto;
+    margin-bottom: 30%;
+}
+.profile-btn {
+    display: flex;
+    margin-top: 20px;
+}
+.login-profile{
+    position: relative;
+    bottom: -150px;
+}
+/* .profile__change-btn {
+    margin-right: 20px;
+} */
+.form-btn{
+    margin-right: 20px;
+}
+.form-btn:hover{
+    background: rgb(53, 56, 230);
+}
+.input-edit-profile{
+    width: 10%;
+    height: 70px;
+}
+.profile__change-btn{
+    position: relative;
+    bottom: -170px;
+}
+.profile-email{
+    position: relative;
+    bottom: -150px;
+}

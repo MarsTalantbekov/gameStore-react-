@@ -1,0 +1,63 @@
+.reviews{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    /* background: white; */
+}
+
+.games-reviews{
+    display: flex;
+    flex-direction: column;
+}
+.sekiro{
+    width: 80%;
+    height: 80%;
+    margin-bottom: 10%;
+    display: flex;
+}
+.sekiro-img{
+    width: 15%;
+    height: 15%;
+    margin-right: 20px;
+}
+.platform-date{
+    display: flex;
+}
+.platform{
+    color: rgb(46, 46, 177);
+    font-size: 13px;
+    margin-right: 10px;
+}
+.reviews-date{
+    font-size: 14px;
+    opacity: 0.7;
+}
+.text{
+    flex-direction: column;
+}
+.content-title{
+    font-size: 14px;
+}
+.user-reviews{
+    font-size: 14px;
+}
+.upcoming-games{
+    width: 70%;
+}
+.upcoming-title{
+    font-weight: bold;
+}
+.block{
+    display: flex;
+    margin-top: 20px;
+}
+.number{
+    width: 35px;
+    height: 35px;
+    background-color: rgb(85, 88, 237);
+    border-radius: 60px;
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

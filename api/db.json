@@ -1,0 +1,162 @@
+{
+  "users": [
+    {
+      "login": "Mars",
+      "password": "123456789",
+      "email": "mars@gmail.com",
+      "id": 1
+    },
+    {
+      "email": "marstalantbekov@gmail.com",
+      "password": "$2a$10$X5X1/xJqYZblh6SwHyCcl.Ottr5LoSCPlPbzv74czsLmnrr0N3ouW",
+      "username": "Париж ",
+      "id": 2
+    },
+    {
+      "email": "mars1@gmail.com",
+      "password": "$2a$10$8bEgk9RT75O/muoIm08lBuT8CIG3kvFrbVku9DLt8a0oIHExlboku",
+      "username": "mars",
+      "id": 3
+    },
+    {
+      "password": "$2a$10$79oBPrNYPMP.7Mlw1CXBfOJi6lCrRkOToHeVtjHjx1A3PQRu7spMq",
+      "email": "marssdd@gmail.com",
+      "username": "mars4",
+      "id": 4
+    },
+    {
+      "password": "$2a$10$LlwYxAn0BhbDYiKYcYEUdeyeUsPC/Oy70fXgyjuR2jkLTfFc7EOlq",
+      "email": "mars2@gmail.com",
+      "username": "Talant",
+      "id": 5
+    },
+    {
+      "email": "mars3@gmail.com",
+      "password": "$2a$10$i0q2ESbg.eU1oJQVzY42huMcu1lvskAFWrVQoUnD3.9U6xNBF2oGO",
+      "username": "Marsssddddd",
+      "id": 6
+    },
+    {
+      "email": "mars5@gmail.com",
+      "password": "$2a$10$Qz8URd3FaiIwvzeHqPPNbed2n1wPKi3aD3DIeiETRheghChmDP5Gy",
+      "username": "Marssssssss",
+      "id": 7
+    },
+    {
+      "email": "mars10@gmail.com",
+      "password": "$2a$10$QOjJpqe3pyECmIXzNlUSQe1a9XiZSkSJUZu39Lvsxb6TkQ/PT6gxq",
+      "username": "NASA",
+      "id": 8
+    },
+    {
+      "email": "mars11@gmail.com",
+      "password": "$2a$10$lPDSbURAq7Mari00V3zHWuB24ECvYliBn2EyYGFyOTV1wB1H5/oNO",
+      "username": "koa",
+      "id": 9
+    },
+    {
+      "password": "$2a$10$4tmc7jWFvLsGUrT7yqFXCuZrdyBzUHKwHxiEgVFe93EbX7Ii5sD9i",
+      "email": "asd@gmail.com",
+      "username": "as",
+      "id": 10
+    },
+    {
+      "email": "mars90@gmail.com",
+      "password": "$2a$10$KSZ07UP32dPiNQjm2McaBOd13zvmu/R3YLDTFVoC5BQPbqtdocCZu",
+      "username": "NASA",
+      "id": 11
+    },
+    {
+      "email": "mars99@gmai.com",
+      "password": "$2a$10$WdOcJK88BalOQtjKDHD82.dxmwOys/ObigNpzsJzkPGtk6FTdGzRu",
+      "username": "Mars",
+      "id": 12
+    },
+    {
+      "email": "ernis99@gmail.com",
+      "password": "$2a$10$HahXvviLEIsbL9g/ldMxtuDiAiPqMa.eBbVt/zCyvoV7JXXDxvpqm",
+      "username": "ernis",
+      "id": 13
+    },
+    {
+      "email": "ernis90@gmail.com",
+      "password": "$2a$10$JPgX/6CAqI4XtMfa5zA1CeY0W3SFL3N.ms31B/Lu3sBpd.uKSskAK",
+      "username": "mnars",
+      "id": 14
+    },
+    {
+      "email": "uimail@com",
+      "password": "$2a$10$Hmy.Btj50gsqjo1gIgnkEeYCUE7WRz.fM1XP.twXZ4d95uytBAyUu",
+      "username": "ui",
+      "id": 15
+    },
+    {
+      "email": "prikol@gmail.com",
+      "password": "$2a$10$yjcij6k3MTUVlfF6Ti.HVuFoeWw/Blk9rbuPWzrQU.0CyZ8Yc2Cxq",
+      "username": "login",
+      "id": 16
+    },
+    {
+      "email": "kola@gmail.com",
+      "password": "$2a$10$Ehs1P3YZv7PggY2YQYo0l.JEV8ykP3PHJktrE1wMyTDfu1Bw.RFNu",
+      "username": "loli",
+      "id": 17
+    },
+    {
+      "email": "lol@gmail.com",
+      "password": "$2a$10$ZGkAleAv23GMf6E6GhCr/uJ0vuewYhX23qAE/xsBxiz3gCP3dJZC2",
+      "username": "loool",
+      "id": 18
+    }
+  ],
+  "comments": [
+    {
+      "commentsNameApi": "Mars",
+      "commentsDescrApi": "fanta",
+      "id": 1
+    },
+    {
+      "commentsDescrApi": "Крутая игра",
+      "id": 2
+    },
+    {
+      "commentsDescrApi": "Дота говно",
+      "id": 3
+    },
+    {
+      "commentsDescrApi": "хорошая игра",
+      "id": 4
+    },
+    {
+      "commentsDescrApi": "asdas",
+      "id": 5
+    }
+  ],
+  "games": [
+    {
+      "gameTitle": "Mortal Kombat",
+      "gameNews": "В Mortal Kombat 12 может появиться герой из прошлых частей",
+      "gameImg": "./img/mortal-kombat.jpg"
+    },
+    {
+      "gameTitle": "Assassin's Creed Valhalla",
+      "gameNews": "'Осада Парижа' и Интерактивный тур уже скоро увидят свет, но после этого выйдет еще много контента.",
+      "gameImg": "./img/assassin-creed.jpg"
+    },
+    {
+      "gameTitle": "Mortal Kombat",
+      "gameNews": "В Mortal Kombat 12 может появиться герой из прошлых частей",
+      "gameImg": "./img/mortal-kombat.jpg"
+    },
+    {
+      "gameTitle": "Mortal Kombat",
+      "gameNews": "В Mortal Kombat 12 может появиться герой из прошлых частей",
+      "gameImg": "./img/mortal-kombat.jpg"
+    },
+    {
+      "gameTitle": "Mortal Kombat",
+      "gameNews": "В Mortal Kombat 12 может появиться герой из прошлых частей",
+      "gameImg": "./img/mortal-kombat.jpg"
+    }
+  ]
+}
