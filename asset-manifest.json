@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/MarsTalantbekov/gameStore-react-.git/static/css/main.cba20cea.css",
+    "main.js": "/MarsTalantbekov/gameStore-react-.git/static/js/main.af596dcc.js",
+    "static/js/787.b8e24bc7.chunk.js": "/MarsTalantbekov/gameStore-react-.git/static/js/787.b8e24bc7.chunk.js",
+    "static/media/valhalla1.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/valhalla1.5b3a4ec34dcb6638abe0.jpg",
+    "static/media/img-01.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/img-01.2cb7d3fdf735ccf619f3.jpg",
+    "static/media/forza.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/forza.e7932d0f84e99cb71949.jpg",
+    "static/media/nathan.png": "/MarsTalantbekov/gameStore-react-.git/static/media/nathan.b44241a7aa0f67fdb35c.png",
+    "static/media/sam.png": "/MarsTalantbekov/gameStore-react-.git/static/media/sam.9bf33e929a5fa2e10455.png",
+    "static/media/elli.png": "/MarsTalantbekov/gameStore-react-.git/static/media/elli.7bc76d4fde7795b096ea.png",
+    "static/media/left4dead.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/left4dead.fa482d4bbffe520fe390.jpg",
+    "static/media/gta-5.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/gta-5.e7e86c47fbfc133172d3.jpg",
+    "static/media/call-of-duty.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/call-of-duty.a128516278507cda0cfa.jpg",
+    "static/media/joel.png": "/MarsTalantbekov/gameStore-react-.git/static/media/joel.3d3b80fefada2e0f376a.png",
+    "static/media/warship.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/warship.506251ffff981ff0e1cb.jpg",
+    "static/media/fortnite.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/fortnite.68d56da1df4ab9cea5fc.jpg",
+    "static/media/assassin-latest.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/assassin-latest.42f5db747f732b5a52f6.jpg",
+    "static/media/dota2.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/dota2.3f86da6fc3a55edcb73c.jpg",
+    "static/media/rdr2.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/rdr2.83ab47145a2a16a13876.jpg",
+    "static/media/rage.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/rage.b6f8be620cec920b61a8.jpg",
+    "static/media/crackdown.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/crackdown.bcbe02da04581cef2fa3.jpg",
+    "static/media/asssassin-creed.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/asssassin-creed.5926a2e5a0faf4f2f1cb.jpg",
+    "static/media/mortal-combat.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/mortal-combat.807fefb2f9420bceba75.jpg",
+    "static/media/the-last-of-us.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/the-last-of-us.5e384e81ab9ec8df8b06.jpg",
+    "static/media/footer-phone.png": "/MarsTalantbekov/gameStore-react-.git/static/media/footer-phone.b35cb9c612b43b1aaeaa.png",
+    "static/media/sekiro.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/sekiro.2a14027a238c57969410.jpg",
+    "static/media/cs-go.jpg": "/MarsTalantbekov/gameStore-react-.git/static/media/cs-go.0a5f908dfe6e1a3e564a.jpg",
+    "static/media/footer-e-mail.png": "/MarsTalantbekov/gameStore-react-.git/static/media/footer-e-mail.f33e9d7389425e7ac652.png",
+    "index.html": "/MarsTalantbekov/gameStore-react-.git/index.html",
+    "main.cba20cea.css.map": "/MarsTalantbekov/gameStore-react-.git/static/css/main.cba20cea.css.map",
+    "main.af596dcc.js.map": "/MarsTalantbekov/gameStore-react-.git/static/js/main.af596dcc.js.map",
+    "787.b8e24bc7.chunk.js.map": "/MarsTalantbekov/gameStore-react-.git/static/js/787.b8e24bc7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cba20cea.css",
+    "static/js/main.af596dcc.js"
+  ]
+}
